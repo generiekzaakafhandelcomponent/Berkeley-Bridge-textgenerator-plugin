@@ -2,7 +2,7 @@ rootProject.name = "Berkeley-Bridge-textgenerator-plugin"
 include(
     "backend",
     "backend:app",
-    "backend:berkelybridge-textgenerator",
+    "backend:berkeleybridge-textgenerator",
     "frontend",
 )
 

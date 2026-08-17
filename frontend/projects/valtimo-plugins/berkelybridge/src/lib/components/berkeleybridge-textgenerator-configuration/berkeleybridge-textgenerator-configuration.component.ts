@@ -23,9 +23,9 @@ import {BehaviorSubject, combineLatest, Observable, Subscription, take} from 'rx
 import {BerkelyBridgeTextGeneratorConfig} from "../../models";
 
 @Component({
-  selector: 'valtimo-berkelybridge-textgenerator-configuration',
-  templateUrl: './berkelybridge-textgenerator-configuration.component.html',
-  styleUrls: ['./berkelybridge-textgenerator-configuration.component.scss'],
+  selector: 'valtimo-berkeleybridge-textgenerator-configuration',
+  templateUrl: './berkeleybridge-textgenerator-configuration.component.html',
+  styleUrls: ['./berkeleybridge-textgenerator-configuration.component.scss'],
 })
 export class BerkelybridgeTextgeneratorConfigurationComponent
   implements PluginConfigurationComponent, OnInit, OnDestroy

@@ -24,8 +24,8 @@ To run this plugin locally you need to start the backend and frontend separately
 If you want to import this plugin into your implementation, run the following Gradle tasks
 
 1. `gradlew clean`
-2. `gradlew :backend:berkelybridge-textgenerator:classes`
-3. `gradlew :backend:berkelybridge-textgenerator:jar`
-4. `gradlew :backend:berkelybridge-textgenerator:sourcesJar`
+2. `gradlew :backend:berkeleybridge-textgenerator:classes`
+3. `gradlew :backend:berkeleybridge-textgenerator:jar`
+4. `gradlew :backend:berkeleybridge-textgenerator:sourcesJar`
 
-The jar and sources.jar files can be found under [`backend/berkelybridge-textgenerator/build/libs/`](backend/berkelybridge-textgenerator/build/libs/). Copy these to your implementation project.
+The jar and sources.jar files can be found under [`backend/berkeleybridge-textgenerator/build/libs/`](backend/berkeleybridge-textgenerator/build/libs/). Copy these to your implementation project.

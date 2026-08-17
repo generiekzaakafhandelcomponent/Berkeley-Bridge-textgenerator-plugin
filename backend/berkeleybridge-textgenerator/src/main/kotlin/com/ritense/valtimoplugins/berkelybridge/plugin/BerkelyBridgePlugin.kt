@@ -35,8 +35,8 @@ import com.ritense.valtimoplugins.berkelybridge.client.BerkelyBridgeClient
 import com.ritense.valueresolver.ValueResolverService
 import io.github.oshai.kotlinlogging.KotlinLogging
 import java.net.URL
-import org.camunda.bpm.engine.delegate.DelegateExecution
-import org.camunda.bpm.engine.variable.Variables
+import org.operaton.bpm.engine.delegate.DelegateExecution
+import org.operaton.bpm.engine.variable.Variables
 import org.springframework.context.ApplicationEventPublisher
 
 private val logger = KotlinLogging.logger {}

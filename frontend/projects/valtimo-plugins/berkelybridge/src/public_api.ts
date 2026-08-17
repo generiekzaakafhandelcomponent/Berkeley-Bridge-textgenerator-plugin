@@ -22,7 +22,7 @@
  */
 
 export * from './lib/models';
-export * from './lib/berkelybridge-textgenerator-plugin-module';
-export * from './lib/berkelybridge-textgenerator-plugin.specification';
-export * from './lib/components/berkelybridge-textgenerator-configuration/berkelybridge-textgenerator-configuration.component';
+export * from './lib/berkeleybridge-textgenerator-plugin-module';
+export * from './lib/berkeleybridge-textgenerator-plugin.specification';
+export * from './lib/components/berkeleybridge-textgenerator-configuration/berkeleybridge-textgenerator-configuration.component';
 export * from './lib/components/text-generation/text-generation-configuration.component';

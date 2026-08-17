@@ -14,7 +14,7 @@ dependencies {
     }
 
     // Plugins
-    implementation(project(":backend:berkelybridge-textgenerator"))
+    implementation(project(":backend:berkeleybridge-textgenerator"))
 }
 
 tasks.jar {
