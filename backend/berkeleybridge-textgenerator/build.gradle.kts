@@ -15,7 +15,7 @@
  */
 
 dockerCompose {
-    setProjectName("berkelybridge-textgenerator")
+    setProjectName("berkeleybridge-textgenerator")
     isRequiredBy(project.tasks.integrationTesting)
 
     tasks.integrationTesting {

@@ -20,7 +20,7 @@
 import {NgModule} from '@angular/core';
 import {
     BerkelybridgeTextgeneratorConfigurationComponent
-} from './components/berkelybridge-textgenerator-configuration/berkelybridge-textgenerator-configuration.component';
+} from './components/berkeleybridge-textgenerator-configuration/berkeleybridge-textgenerator-configuration.component';
 import {CommonModule} from '@angular/common';
 import {PluginTranslatePipeModule} from '@valtimo/plugin';
 

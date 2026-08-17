@@ -18,7 +18,7 @@
  */
 
 import {PluginSpecification} from '@valtimo/plugin';
-import {BerkelybridgeTextgeneratorConfigurationComponent} from './components/berkelybridge-textgenerator-configuration/berkelybridge-textgenerator-configuration.component';
+import {BerkelybridgeTextgeneratorConfigurationComponent} from './components/berkeleybridge-textgenerator-configuration/berkeleybridge-textgenerator-configuration.component';
 import {TextGenerationConfigurationComponent} from "./components/text-generation/text-generation-configuration.component";
 import {BERKELYBRIDGE_TEXTGENERATION_PLUGIN_LOGO_BASE64} from "./assets/berkelybridge-textgeneration-plugin-logo";
 import {
